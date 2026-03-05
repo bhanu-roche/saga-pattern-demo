@@ -1,0 +1,21 @@
+package com.example.saga.common.events;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+import lombok.NoArgsConstructor;
+import lombok.experimental.SuperBuilder;
+
+import java.math.BigDecimal;
+
+@Data
+@SuperBuilder
+@NoArgsConstructor
+@AllArgsConstructor
+@EqualsAndHashCode(callSuper = true)
+public class OrderCreatedEvent extends BaseEvent {
+    private String customerId;
+    private String productId;
+    private Integer quantity;
+    private BigDecimal amount;
+}
